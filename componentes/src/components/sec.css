@@ -1,0 +1,16 @@
+.seccion1{
+   display: flex;
+    justify-content: center;
+    align-items: anchor-center;
+    gap: 187px;
+}
+.seccion1 h4{
+    font-size: 30px;
+    color: #FFFFFF;
+    line-height: 25px;
+}
+
+.seccion1 a{
+    color: #B9B2C4;
+    font-size: 16px;
+}

@@ -1,0 +1,80 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.sec{
+background:#3C00A3;
+width: 100%;
+}
+.sec h1 {
+ color:white;
+ margin: 11px
+}
+.sec1  {
+    display: flex;
+    justify-content: center;
+    gap: 29px;
+    
+}
+.sec1 img{
+  width: 150px;
+}
+
+.sec1 button{
+    border: solid 1px;
+  background: whitesmoke;
+}
+.sec11{
+  margin-top: 36px;
+}
+.sec111 img{
+  width: 1px;
+}
+.sec2{
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    text-align: inherit;
+     overflow: visible;
+     transition: transform 0.5s ease;
+    
+
+}
+.sec3 img{
+  width: 350px;
+}
+.sec3 button{
+  border: solid 1px;
+  background: whitesmoke;
+}
+
+.sec4{
+  border: solid 1px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}

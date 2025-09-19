@@ -1,0 +1,34 @@
+.card{
+    border: solid 1px;
+    background: #20204D;
+    border-radius: 40px;
+    width: 368px;
+    height: 230px;
+    display: flex;
+    justify-content: center;
+    gap: 173px;
+}
+.seccioness{
+    display: flex;
+    flex-direction: column;
+}
+.card3 img{
+    width: 30px;
+}
+.card__date{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.card1 h4{
+    font-size: 18px;
+}
+.card2 a{
+    color: white;
+}
+.cardicon{
+    display: flex;
+    flex-direction: column;
+    margin-top: 92px;
+    gap: 31px;
+}

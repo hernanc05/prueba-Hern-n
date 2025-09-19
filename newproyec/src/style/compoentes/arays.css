@@ -1,0 +1,32 @@
+.container__arays{
+    display: flex;
+    flex-direction: column;
+    width: 323px;
+    padding-top: 10px;
+
+
+}
+
+.container__ara{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.container__ar{
+    display: flex;
+    flex-direction: column;
+    align-items: normal;
+    gap: 14px;
+    padding-top: 20px;
+}
+
+.datos__transacciones{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.container__c1{
+    display: flex;
+    width: max-content;
+    gap: 15px;
+}

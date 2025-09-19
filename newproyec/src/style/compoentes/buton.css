@@ -1,0 +1,14 @@
+.container__button{
+    display: flex;
+    justify-content: space-between;
+    width: 95%;
+    margin-top: 20px;
+    text-align: center;
+    
+}
+.boton_contenido button{
+    background-color: #20204D;
+    border-radius: 15px;
+    width: 70px;
+    height: 65px;;
+}
